@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-13T09:07:57Z",
+  "updatedAt": "2026-12-03T20:16:39.999Z",
   "prospects": [
     {
       "id": "louise-hurley",
@@ -1899,8 +1899,548 @@
         "https://www.libbysalord.com/wellnesscoaching"
       ],
       "message": "Hey Libby, hope you're doing well and thank you for connecting.\n\nYour resilience and EFT coaching offers women and mothers ongoing support beyond a single session.\n\nWould support with consultation funnels and email follow-up, or Meta ads, be useful for your offer?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported parenting programme and women leadership launches, connecting messaging, copywriting, landing pages, funnels, email and the launch tech and automations.\n\nHappy to share a relevant portfolio example and hear what you're planning if useful—no pressure."
+    },
+    {
+      "id": "beckymollenkamp",
+      "name": "Becky Mollenkamp",
+      "region": "US",
+      "location": "St Louis, Missouri, United States",
+      "niche": "Business · women's leadership",
+      "linkedin": "https://www.linkedin.com/in/beckymollenkamp/",
+      "source": "https://beckymollenkamp.com/coaching/",
+      "offer": "Three-month private business coaching",
+      "reason": "Potential fit for Preet's consultation funnels and email nurture. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/beckymollenkamp/",
+        "https://beckymollenkamp.com/coaching/"
+      ],
+      "message": "Hey Becky, hope you're doing well and thank you for connecting :)\n\nI noticed your coaching helps mission-driven founders step into the CEO role.\n\nWould support with consultation funnels and email nurture be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "elysetager",
+      "name": "Elyse Tager",
+      "region": "US",
+      "location": "Alameda, California, United States",
+      "niche": "Business coaching",
+      "linkedin": "https://www.linkedin.com/in/elysetager/",
+      "source": "https://www.elysetager.com/business-coaching/",
+      "offer": "Break Through six-session and Business Accelerator packages",
+      "reason": "Potential fit for Preet's workshop funnels and follow-up emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/elysetager/",
+        "https://www.elysetager.com/business-coaching/"
+      ],
+      "message": "Hey Elyse, hope you're doing well and thank you for connecting :)\n\nI noticed your Break Through package gives women entrepreneurs a structured route from ideas to a growth plan.\n\nWould support with workshop funnels and follow-up emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "marybicknell",
+      "name": "Mary Bicknell",
+      "region": "US",
+      "location": "Lake Oswego, Oregon, United States",
+      "niche": "Business · mindset",
+      "linkedin": "https://www.linkedin.com/in/marybicknell/",
+      "source": "https://marybicknell.mykajabi.com/store",
+      "offer": "Paid self-study courses and private leadership coaching",
+      "reason": "Potential fit for Preet's course sales pages and email journeys. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/marybicknell/",
+        "https://marybicknell.mykajabi.com/store"
+      ],
+      "message": "Hey Mary, hope you're doing well and thank you for connecting :)\n\nI noticed your shop combines practical self-study products with private leadership coaching.\n\nWould support with course sales pages and email journeys be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "pamela-bruner",
+      "name": "Pamela Bruner",
+      "region": "US",
+      "location": "Fletcher, North Carolina, United States",
+      "niche": "Business · marketing coaching",
+      "linkedin": "https://www.linkedin.com/in/pamela-bruner/",
+      "source": "https://attractclientsonline.com/impactx/",
+      "offer": "ImpactX business coaching for coaches and experts",
+      "reason": "Potential fit for Preet's webinar pages and enrolment email execution. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/pamela-bruner/",
+        "https://attractclientsonline.com/impactx/"
+      ],
+      "message": "Hey Pamela, hope you're doing well and thank you for connecting :)\n\nI noticed ImpactX combines business growth with messaging support for coaches and experts.\n\nWould support with webinar pages and enrolment email execution be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "heather-colledge-99685b78",
+      "name": "Heather Colledge",
+      "region": "US",
+      "location": "Salt Lake City, Utah, United States",
+      "niche": "Business · health-professional coaching",
+      "linkedin": "https://www.linkedin.com/in/heather-colledge-99685b78/",
+      "source": "https://www.heathercolledge.com/academy",
+      "offer": "ELITE Nurse to Coach Academy",
+      "reason": "Potential fit for Preet's enrolment pages and onboarding emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request. Respect her organic/LinkedIn-led acquisition approach; lead with complementary execution.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/heather-colledge-99685b78/",
+        "https://www.heathercolledge.com/academy"
+      ],
+      "message": "Hey Heather, hope you're doing well and thank you for connecting :)\n\nI noticed your Academy supports health professionals through small-group business mentorship.\n\nWould support with enrolment pages and onboarding emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "mollygolive",
+      "name": "Molly Mahoney",
+      "region": "US",
+      "location": "Anaheim, California, United States",
+      "niche": "AI · content education",
+      "linkedin": "https://www.linkedin.com/in/mollygolive/",
+      "source": "https://aiify.me/aistars",
+      "offer": "AI Stars paid training and certification membership",
+      "reason": "Potential fit for Preet's membership campaign pages and webinar/email funnels. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/mollygolive/",
+        "https://aiify.me/aistars"
+      ],
+      "message": "Hey Molly, hope you're doing well and thank you for connecting :)\n\nI noticed AI Stars helps business owners use AI while keeping their own voice in their marketing.\n\nWould support with membership campaign pages and webinar/email funnels be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "kimgarst",
+      "name": "Kim Garst",
+      "region": "US",
+      "location": "Blacksburg, Virginia, United States",
+      "niche": "AI · marketing coaching",
+      "linkedin": "https://www.linkedin.com/in/kimgarst/",
+      "source": "https://kimgarst.com/",
+      "offer": "Authority Creator group coaching and AI marketing education",
+      "reason": "Potential fit for Preet's programme launch execution and email funnels. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request. Also on Skool; coordinate one outreach channel.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/kimgarst/",
+        "https://kimgarst.com/"
+      ],
+      "message": "Hey Kim, hope you're doing well and thank you for connecting :)\n\nI noticed Authority Creator brings practical AI marketing and authority-building together.\n\nWould support with programme launch execution and email funnels be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "denisewakeman",
+      "name": "Denise Wakeman",
+      "region": "US",
+      "location": "Los Angeles, California, United States",
+      "niche": "AI · content education",
+      "linkedin": "https://www.linkedin.com/in/denisewakeman/",
+      "source": "https://denisewakeman.thrivecart.com/ai-success-club/",
+      "offer": "AI Success Club paid training library",
+      "reason": "Potential fit for Preet's offer pages and email nurture. Source refers to a closed intake or an earlier promotional deadline; discuss future launch or ongoing offer support, not an assumed open cohort.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/denisewakeman/",
+        "https://denisewakeman.thrivecart.com/ai-success-club/"
+      ],
+      "message": "Hey Denise, hope you're doing well and thank you for connecting :)\n\nI noticed AI Success Club gives business owners practical content and copywriting training.\n\nWould support with offer pages and email nurture be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "karenyankovich",
+      "name": "Karen Yankovich",
+      "region": "US",
+      "location": "New York, New York, United States",
+      "niche": "Marketing · visibility coaching",
+      "linkedin": "https://www.linkedin.com/in/karenyankovich/",
+      "source": "https://karenyankovich.com/",
+      "offer": "LinkedIn strategy training and private services",
+      "reason": "Potential fit for Preet's workshop registration and email follow-up. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request. Respect her organic/LinkedIn-led acquisition approach; lead with complementary execution.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/karenyankovich/",
+        "https://karenyankovich.com/"
+      ],
+      "message": "Hey Karen, hope you're doing well and thank you for connecting :)\n\nI noticed your LinkedIn education connects expert visibility with business opportunities.\n\nWould support with workshop registration and email follow-up be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "jereshiahawk",
+      "name": "Jereshia Hawk",
+      "region": "US",
+      "location": "Los Angeles, California, United States",
+      "niche": "Business · CEO coaching",
+      "linkedin": "https://www.linkedin.com/in/jereshiahawk/",
+      "source": "https://www.jereshiahawk.com/",
+      "offer": "Private strategic advisory and business coaching",
+      "reason": "Potential fit for Preet's consultation pages and email nurture. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/jereshiahawk/",
+        "https://www.jereshiahawk.com/"
+      ],
+      "message": "Hey Jereshia, hope you're doing well and thank you for connecting :)\n\nI noticed your advisory helps CEOs build businesses around their life and goals.\n\nWould support with consultation pages and email nurture be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "diannwingertcoaching",
+      "name": "Diann Wingert",
+      "region": "US",
+      "location": "Oceanside, Oregon, United States",
+      "niche": "Business · productivity",
+      "linkedin": "https://www.linkedin.com/in/diannwingertcoaching/",
+      "source": "https://www.diannwingertcoaching.com/",
+      "offer": "Private ADHD-informed business strategy and coaching",
+      "reason": "Potential fit for Preet's clear consultation funnels and email follow-up. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/diannwingertcoaching/",
+        "https://www.diannwingertcoaching.com/"
+      ],
+      "message": "Hey Diann, hope you're doing well and thank you for connecting :)\n\nI noticed your ADHD-ish approach helps entrepreneurs build around how they actually work.\n\nWould support with clear consultation funnels and email follow-up be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "andrea-liebross-speaker-coach-author",
+      "name": "Andrea Liebross",
+      "region": "US",
+      "location": "Carmel, Indiana, United States",
+      "niche": "Business · women's leadership",
+      "linkedin": "https://www.linkedin.com/in/andrea-liebross-speaker-coach-author/",
+      "source": "https://www.andrealiebross.com/the-collective",
+      "offer": "She Thinks Big Collective coaching",
+      "reason": "Potential fit for Preet's workshop registration and enrolment emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/andrea-liebross-speaker-coach-author/",
+        "https://www.andrealiebross.com/the-collective"
+      ],
+      "message": "Hey Andrea, hope you're doing well and thank you for connecting :)\n\nI noticed The Collective coaches the woman alongside her business.\n\nWould support with workshop registration and enrolment emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "rachealcook",
+      "name": "Racheal Cook",
+      "region": "US",
+      "location": "Richmond, Virginia, United States",
+      "niche": "Business · women entrepreneurs",
+      "linkedin": "https://www.linkedin.com/in/rachealcook/",
+      "source": "https://theceocollective.com/",
+      "offer": "The CEO Collective mentorship programme",
+      "reason": "Potential fit for Preet's membership campaign implementation and email nurture. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/rachealcook/",
+        "https://theceocollective.com/"
+      ],
+      "message": "Hey Racheal, hope you're doing well and thank you for connecting :)\n\nI noticed The CEO Collective combines planning, coaching and community for women running service businesses.\n\nWould support with membership campaign implementation and email nurture be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "cindyschulson",
+      "name": "Cindy Schulson",
+      "region": "US",
+      "location": "San Diego, California, United States",
+      "niche": "Marketing · coaching education",
+      "linkedin": "https://www.linkedin.com/in/cindyschulson/",
+      "source": "https://marketingfromwithin.com/coaching-marketing-for-coaches/",
+      "offer": "Marketing with Heart coaching",
+      "reason": "Potential fit for Preet's webinar funnels and launch email execution. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/cindyschulson/",
+        "https://marketingfromwithin.com/coaching-marketing-for-coaches/"
+      ],
+      "message": "Hey Cindy, hope you're doing well and thank you for connecting :)\n\nI noticed Marketing with Heart helps coaches clarify their offer and communicate their value.\n\nWould support with webinar funnels and launch email execution be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "kendallcoach",
+      "name": "Kendall SummerHawk",
+      "region": "US",
+      "location": "Tucson, Arizona, United States",
+      "niche": "Business · coach education",
+      "linkedin": "https://www.linkedin.com/in/kendallcoach/",
+      "source": "https://kendallsummerhawk.com/",
+      "offer": "Business and money coach certification",
+      "reason": "Potential fit for Preet's training launch pages and enrolment emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/kendallcoach/",
+        "https://kendallsummerhawk.com/"
+      ],
+      "message": "Hey Kendall, hope you're doing well and thank you for connecting :)\n\nI noticed your certification gives women coaches practical content to use with their clients.\n\nWould support with training launch pages and enrolment emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "patriciakeating",
+      "name": "Patti Keating",
+      "region": "US",
+      "location": "Lake Oswego, Oregon, United States",
+      "niche": "Business · visibility",
+      "linkedin": "https://www.linkedin.com/in/patriciakeating/",
+      "source": "https://pattikeating.com/purpose-to-profit/",
+      "offer": "Purpose to Profit eight-week visibility sprint",
+      "reason": "Potential fit for Preet's registration funnels and launch emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/patriciakeating/",
+        "https://pattikeating.com/purpose-to-profit/"
+      ],
+      "message": "Hey Patti, hope you're doing well and thank you for connecting :)\n\nI noticed Purpose to Profit structures visibility work into an eight-week journey.\n\nWould support with registration funnels and launch emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "lisasasevich",
+      "name": "Lisa Sasevich",
+      "region": "US",
+      "location": "San Diego County, California, United States",
+      "niche": "Business · sales education",
+      "linkedin": "https://www.linkedin.com/in/lisasasevich/",
+      "source": "https://lisasasevich.com/",
+      "offer": "Online sales-conversion training",
+      "reason": "Potential fit for Preet's virtual-event pages and campaign email execution. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/lisasasevich/",
+        "https://lisasasevich.com/"
+      ],
+      "message": "Hey Lisa, hope you're doing well and thank you for connecting :)\n\nI noticed your training helps experts shape a clear offer without feeling pushy.\n\nWould support with virtual-event pages and campaign email execution be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "jeannagabellini",
+      "name": "Jeanna Gabellini",
+      "region": "US",
+      "location": "Benicia, California, United States",
+      "niche": "Business · mindset",
+      "linkedin": "https://www.linkedin.com/in/jeannagabellini/",
+      "source": "https://masterpeacecoaching.com/",
+      "offer": "MasterPeace business coaching and programmes",
+      "reason": "Potential fit for Preet's programme funnels and email nurture. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/jeannagabellini/",
+        "https://masterpeacecoaching.com/"
+      ],
+      "message": "Hey Jeanna, hope you're doing well and thank you for connecting :)\n\nI noticed MasterPeace connects business growth with a more enjoyable way of working.\n\nWould support with programme funnels and email nurture be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "sherrysamuelslifeandleadershipcoach",
+      "name": "Sherry Samuels",
+      "region": "US",
+      "location": "Washington DC–Baltimore area, United States",
+      "niche": "Leadership · personal development",
+      "linkedin": "https://www.linkedin.com/in/sherrysamuelslifeandleadershipcoach/",
+      "source": "https://chrysalid-coaching.teachable.com/",
+      "offer": "Getting to the Core paid individual coaching",
+      "reason": "Potential fit for Preet's programme pages and consultation follow-up. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/sherrysamuelslifeandleadershipcoach/",
+        "https://chrysalid-coaching.teachable.com/"
+      ],
+      "message": "Hey Sherry, hope you're doing well and thank you for connecting :)\n\nI noticed Getting to the Core offers structured support around confidence and finding your voice.\n\nWould support with programme pages and consultation follow-up be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "jessicastansberry",
+      "name": "Jessica Stansberry",
+      "region": "US",
+      "location": "West Jefferson, North Carolina, United States",
+      "niche": "Business · content · courses",
+      "linkedin": "https://www.linkedin.com/in/jessicastansberry/",
+      "source": "https://heyjessica.com/home",
+      "offer": "Business coaching and digital educational products",
+      "reason": "Potential fit for Preet's digital-product launches and email funnels. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/jessicastansberry/",
+        "https://heyjessica.com/home"
+      ],
+      "message": "Hey Jessica, hope you're doing well and thank you for connecting :)\n\nI noticed your content education and business coaching help entrepreneurs turn knowledge into an online business.\n\nWould support with digital-product launches and email funnels be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "jennifer-allwood-5b871417",
+      "name": "Jennifer Allwood",
+      "region": "US",
+      "location": "Kansas City, Missouri, United States",
+      "niche": "Business · creative entrepreneurship",
+      "linkedin": "https://www.linkedin.com/in/jennifer-allwood-5b871417/",
+      "source": "https://jenniferallwood.com/learn/",
+      "offer": "Team Allwood coaching and Brand Builder course",
+      "reason": "Potential fit for Preet's course campaign pages and enrolment emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/jennifer-allwood-5b871417/",
+        "https://jenniferallwood.com/learn/"
+      ],
+      "message": "Hey Jennifer, hope you're doing well and thank you for connecting :)\n\nI noticed Brand Builder sits alongside personalised business coaching for women entrepreneurs.\n\nWould support with course campaign pages and enrolment emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "faithmariah",
+      "name": "Faith Mariah",
+      "region": "US",
+      "location": "St Augustine, Florida, United States",
+      "niche": "Business · digital marketing",
+      "linkedin": "https://www.linkedin.com/in/faithmariah/",
+      "source": "https://faithmariah.com/",
+      "offer": "Becoming Boss paid coaching membership",
+      "reason": "Potential fit for Preet's virtual-event registration and membership emails. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request. Respect her organic/LinkedIn-led acquisition approach; lead with complementary execution.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/faithmariah/",
+        "https://faithmariah.com/"
+      ],
+      "message": "Hey Faith, hope you're doing well and thank you for connecting :)\n\nI noticed Becoming Boss combines practical planning with weekly coaching and community.\n\nWould support with virtual-event registration and membership emails be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "natalieeckdahl",
+      "name": "Natalie Eckdahl",
+      "region": "US",
+      "location": "Chattanooga, Tennessee, United States",
+      "niche": "Business · consultant coaching",
+      "linkedin": "https://www.linkedin.com/in/natalieeckdahl/",
+      "source": "https://bizchix.com/",
+      "offer": "BizChix private coaching and consultant programmes",
+      "reason": "Potential fit for Preet's coaching enrolment pages and email nurture. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/natalieeckdahl/",
+        "https://bizchix.com/"
+      ],
+      "message": "Hey Natalie, hope you're doing well and thank you for connecting :)\n\nI noticed your work supports nonprofit consultants building sustainable businesses.\n\nWould support with coaching enrolment pages and email nurture be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "monicafroese",
+      "name": "Monica Froese",
+      "region": "US",
+      "location": "Buffalo, New York, United States",
+      "niche": "Business · AI · digital products",
+      "linkedin": "https://www.linkedin.com/in/monicafroese/",
+      "source": "https://monicafroese.com/",
+      "offer": "Paid digital-product education and AI workshops",
+      "reason": "Potential fit for Preet's campaign implementation and email sequences. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/monicafroese/",
+        "https://monicafroese.com/"
+      ],
+      "message": "Hey Monica, hope you're doing well and thank you for connecting :)\n\nI noticed your education connects digital products with practical systems and AI tools.\n\nWould support with campaign implementation and email sequences be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "lindsaymaloney",
+      "name": "Lindsay Maloney",
+      "region": "US",
+      "location": "Hebron, North Dakota, United States",
+      "niche": "Business · coach education",
+      "linkedin": "https://www.linkedin.com/in/lindsaymaloney/",
+      "source": "https://lindsaymaloney.com/the-confident-coach-club",
+      "offer": "Confident Coach Club paid training membership",
+      "reason": "Potential fit for Preet's membership sales pages and email onboarding. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/lindsaymaloney/",
+        "https://lindsaymaloney.com/the-confident-coach-club"
+      ],
+      "message": "Hey Lindsay, hope you're doing well and thank you for connecting :)\n\nI noticed the Confident Coach Club gives coaches a practical library of business training and templates.\n\nWould support with membership sales pages and email onboarding be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "jengottlieb",
+      "name": "Jen Gottlieb",
+      "region": "US",
+      "location": "South Florida; LinkedIn lists New York, United States",
+      "niche": "Communication · personal branding",
+      "linkedin": "https://www.linkedin.com/in/jengottlieb/",
+      "source": "https://stageleaders.com/",
+      "offer": "Stage Leaders eight-week speaker training",
+      "reason": "Potential fit for Preet's waitlist nurture and your next launch funnel. Source refers to a closed intake or an earlier promotional deadline; discuss future launch or ongoing offer support, not an assumed open cohort. Also on Instagram; coordinate one outreach channel.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/jengottlieb/",
+        "https://stageleaders.com/"
+      ],
+      "message": "Hey Jen, hope you're doing well and thank you for connecting :)\n\nI noticed Stage Leaders gives experts a structured path to developing a bookable keynote.\n\nWould support with waitlist nurture and your next launch funnel be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "meganminns",
+      "name": "Megan Minns King",
+      "region": "US",
+      "location": "Houston, Texas, United States",
+      "niche": "Business · productivity education",
+      "linkedin": "https://www.linkedin.com/in/meganminns/",
+      "source": "https://www.meganminnsking.com/pclk",
+      "offer": "Private Coaching Launch Kit and business education",
+      "reason": "Potential fit for Preet's digital-product launch pages and email journeys. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/meganminns/",
+        "https://www.meganminnsking.com/pclk"
+      ],
+      "message": "Hey Megan, hope you're doing well and thank you for connecting :)\n\nI noticed your Private Coaching Launch Kit helps experts shape a clear one-to-one offer.\n\nWould support with digital-product launch pages and email journeys be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "tracybeavers",
+      "name": "Tracy Beavers",
+      "region": "US",
+      "location": "Little Rock, Arkansas, United States",
+      "niche": "Marketing · visibility coaching",
+      "linkedin": "https://www.linkedin.com/in/tracybeavers/",
+      "source": "https://www.tracybeavers.com/bvme",
+      "offer": "Business Visibility Made Easy eight-week accelerator",
+      "reason": "Potential fit for Preet's cohort registration and enrolment email execution. Source refers to a closed intake or an earlier promotional deadline; discuss future launch or ongoing offer support, not an assumed open cohort.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/tracybeavers/",
+        "https://www.tracybeavers.com/bvme"
+      ],
+      "message": "Hey Tracy, hope you're doing well and thank you for connecting :)\n\nI noticed Business Visibility Made Easy combines feedback with a clear route from visibility to clients.\n\nWould support with cohort registration and enrolment email execution be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "fabipaolini",
+      "name": "Fabi Paolini",
+      "region": "US",
+      "location": "Miami–Fort Lauderdale, Florida, United States",
+      "niche": "Marketing · messaging education",
+      "linkedin": "https://www.linkedin.com/in/fabipaolini/",
+      "source": "https://www.fabipaolini.com/system/",
+      "offer": "Client Magnet System and lead-amplification education",
+      "reason": "Potential fit for Preet's webinar funnels and email campaign delivery. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/fabipaolini/",
+        "https://www.fabipaolini.com/system/"
+      ],
+      "message": "Hey Fabi, hope you're doing well and thank you for connecting :)\n\nI noticed your Client Magnet work helps experts communicate their offer to the buyers it is designed for.\n\nWould support with webinar funnels and email campaign delivery be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
+    },
+    {
+      "id": "kayse-morris-7391b22b2",
+      "name": "Kayse Morris",
+      "region": "US",
+      "location": "Douglas, Georgia, United States",
+      "niche": "Business · course creation · AI education",
+      "linkedin": "https://www.linkedin.com/in/kayse-morris-7391b22b2/",
+      "source": "https://kaysemorris.com/",
+      "offer": "CEO Teacher School and paid digital-business training",
+      "reason": "Potential fit for Preet's course launch execution and email funnels. Confirm current fees, intake and delivery needs; this is a prospect, not a hiring request.",
+      "scoutedAt": "2026-12-04",
+      "checkedAt": "2026-12-03T20:16:39.999Z",
+      "evidenceSources": [
+        "https://www.linkedin.com/in/kayse-morris-7391b22b2/",
+        "https://kaysemorris.com/"
+      ],
+      "message": "Hey Kayse, hope you're doing well and thank you for connecting :)\n\nI noticed CEO Teacher helps educators turn teaching expertise into a business.\n\nWould support with course launch execution and email funnels be useful for your next launch or ongoing enrolment?\n\nI'm Preet, a launch and ads specialist for coaches and course creators. I've supported women's leadership and parenting programme launches, digital courses and US coach virtual-event campaigns. I help connect messaging, Meta ads, landing pages, funnels, copywriting, email and launch tech so the journey works together.\n\nI'd be happy to share a relevant portfolio example and have a brief chat if useful—no pressure."
     }
   ],
-  "lastRunAt": "2026-10-13T09:07:57Z",
-  "summary": "2026-10-13: Added 9 verified LinkedIn profiles: US 5, Dubai 4. Shortfall: 1 Dubai; candidates without verified identity, geography or paid offer excluded. Dedicated business, marketing, AI and content searches completed. Existing records preserved; overlaps flagged; no outreach."
+  "lastRunAt": "2026-12-03T20:16:39.999Z",
+  "summary": "2026-12-04 manual run checkpoint: added 30 US LinkedIn prospects. Dubai/Abu Dhabi target 30 is in progress. Existing records preserved; no outreach. Instagram and Skool feeds unchanged."
 }
