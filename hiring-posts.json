@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-13T09:07:57Z",
-  "lastRunAt": "2026-10-13T09:07:57Z",
+  "updatedAt": "2026-12-03T20:21:54.152Z",
+  "lastRunAt": "2026-12-03T20:21:54.152Z",
   "target": {
     "total": 5,
     "US": 3,
     "Dubai": 2
   },
   "recencyDays": 20,
-  "summary": "2026-10-13: Added 0 hiring posts and 0 LinkedIn jobs. Target US 3 / Dubai 2; shortfall US 3, Dubai 2. Searched hiring, looking-for, seeking, recommendations/referrals, ads, launch/webinar, funnel, email/copywriting and agency support requests, including the 20-day eligibility window 23 September–13 October. No result passed verified publication, geography, coaching/course business category and explicit relevant demand checks. Promotions and unrelated corporate requests excluded. The Ad Girls Lead Strategist search result displayed 3 weeks ago, outside the window; crawl dates not used as posting dates. Existing records preserved; no applications/outreach.",
+  "summary": "2026-12-04 manual rerun: Added 0 verified eligible hiring opportunities. Target US 3 / Dubai 2; shortfall US 3, Dubai 2. Searched public LinkedIn jobs/posts and supporting indexed listings for launch, funnels, Meta ads, email/copywriting and marketing support within the last 20 days. No new result could be verified against all required original publication date, geography, coaching/course-business or relevant agency category, and explicit demand checks. NWM funnel/media-buying roles appeared recent on aggregators but a qualifying original LinkedIn publication was not verified; Marriage Reset listings had conflicting or older dates; HowtoSell category fit was not verified; older Ad Girls and MomentumUp results were excluded. Crawl dates were not treated as publication dates. Existing 3 records preserved. No applications or outreach.",
   "prospects": [
     {
       "id": "job-4457975763",
