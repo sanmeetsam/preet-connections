@@ -2,6 +2,9 @@
 
 Static Vercel dashboard. No cloud database or login. IndexedDB stores tracking in the current browser profile. Public prospects.json contains researched prospect details and drafted messages, but never private tracking notes. Noindex discourages indexing; this is not access control. GitHub repository is currently public.
 
+## Current geography and manual-run scope (4 December 2026)
+Scout LinkedIn prospects in Dubai and the United States only. Abu Dhabi is no longer in scope. Keep the five historical Abu Dhabi records and all browser tracking for backup compatibility, but exclude them from the active LinkedIn workspace and remove the Abu Dhabi region filter. The current manual rerun target is 30 NEW US and 30 NEW Dubai prospects; do not reuse an earlier same-day batch. Instagram and Skool are excluded from this rerun and must remain unchanged. Record a unique runId and actual lastRunCounts because multiple runs can share a scouting date. Normal daily quotas below apply only when no one-off quota is given.
+
 ## Daily updates
 Append new, verified and unique prospects to prospects.json, five based in Dubai and five in the US. Each record needs id (LinkedIn slug), name, region (Dubai or US), niche, location, linkedin (canonical https://www.linkedin.com/in/... URL), source (verified offer page), offer, reason, scoutedAt (YYYY-MM-DD Dubai date), message. Preserve all prior prospects. Bump updatedAt. GitHub commits trigger the linked Vercel deployment. The dashboard merges new IDs only, preserving existing tracking and message edits.
 
