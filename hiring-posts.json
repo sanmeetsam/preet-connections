@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:24:00.259Z",
-  "lastRunAt": "2026-12-04T12:24:00.259Z",
+  "updatedAt": "2026-12-07T15:39:14.806Z",
+  "lastRunAt": "2026-12-07T15:39:14.806Z",
   "target": {
     "US": 3,
     "Dubai": 2
   },
   "recencyDays": 20,
-  "summary": "2026-12-04 second manual rerun: Added 0 new verified eligible hiring opportunities (US target 3, Dubai target 2; shortfall US 3, Dubai 2). Rechecked public LinkedIn posts/jobs for hiring, launch-manager, funnel, content, email and marketing support during the past 20 days. New indexed results were unrelated coaching-delivery jobs, generic recruiter compilations or providers offering their own services. Nations Coaching Institute's relevant media/content request surfaced on a profile, but an original post with verified recent publication and active availability was not established. Kara Loewentheil's profile marketing request had conflicting relative/date context and was not added as a recent opportunity. Crawl dates were not treated as posting dates. All 3 existing records preserved; no outreach or applications. Abu Dhabi excluded.",
+  "summary": "2026-12-07 manual run: Added 0 newly verified eligible hiring opportunities; shortfall US 3 and Dubai 2 against the combined posts/jobs target. Searched the past 20 days for explicit marketing, email, launch, funnel and content-support demand. Original Digital Course Solutions listing shows 3 months ago despite a search snippet suggesting 2 days; excluded. Becca Luna listing redirects as expired; excluded. The Rocket Marketing GCC role requires GCC residency and idiomatic Arabic, with original publication/eligibility not confirmed; excluded. HowtoSell.io Dubai role is full-time onsite for a male-led sales coaching business, not a verified eligible female coach business or agency serving the target category. Other results were jobseekers, recruiters, wrong-region requests or unverified dates. All 3 existing records preserved. No outreach or applications. Instagram and Skool unchanged.",
   "prospects": [
     {
       "id": "job-4457975763",
