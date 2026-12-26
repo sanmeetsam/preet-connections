@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:05:53.122Z",
-  "lastRunAt": "2026-12-26T10:05:53.122Z",
+  "updatedAt": "2026-12-26T10:07:04.197Z",
+  "lastRunAt": "2026-12-26T10:07:04.197Z",
   "target": {
     "US": 3,
     "Dubai": 2
   },
   "recencyDays": 15,
-  "summary": "26 Dec 2026 · 3 US launch announcements. No verified hiring requests (shortfall 3 US and 2 Dubai). LinkedIn posts only.",
+  "summary": "26 Dec 2026 · 3 US launch announcements. No verified hiring requests (shortfall 3 US and 2 Dubai). LinkedIn posts only. Searched Dec 11–26 by keyword and sampled existing Dubai names. Search results are not exhaustive.",
   "prospects": [
     {
       "id": "job-4457975763",
@@ -179,5 +179,9 @@
     "US": 0,
     "Dubai": 0,
     "total": 0
+  },
+  "postCheckpoints": {
+    "hiring": "2026-12-26T10:00:00.000Z",
+    "launch": "2026-12-26T10:00:00.000Z"
   }
 }
