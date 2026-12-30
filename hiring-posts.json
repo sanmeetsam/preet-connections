@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:07:04.197Z",
-  "lastRunAt": "2026-12-26T10:07:04.197Z",
+  "updatedAt": "2026-12-30T18:39:13.338Z",
+  "lastRunAt": "2026-12-30T18:39:13.338Z",
   "target": {
     "US": 3,
     "Dubai": 2
   },
-  "recencyDays": 15,
-  "summary": "26 Dec 2026 · 3 US launch announcements. No verified hiring requests (shortfall 3 US and 2 Dubai). LinkedIn posts only. Searched Dec 11–26 by keyword and sampled existing Dubai names. Search results are not exhaustive.",
+  "recencyDays": 4.356,
+  "summary": "26–30 Dec 2026 · LinkedIn posts only. Two US launches. No qualifying hiring requests found (shortfall US 3, Dubai 2). Keyword searches and selected named prospects, non-exhaustive.",
   "prospects": [
     {
       "id": "job-4457975763",
@@ -172,6 +172,56 @@
       "status": "To review",
       "notes": "",
       "followUp": ""
+    },
+    {
+      "name": "Ashlee Jenkins",
+      "id": "post-7543830219351031808",
+      "platform": "Hiring posts",
+      "signalType": "launch",
+      "sourceType": "LinkedIn post",
+      "linkedin": "https://www.linkedin.com/in/ashlee-jenkins-684665103/",
+      "postUrl": "https://www.linkedin.com/posts/ashlee-jenkins-684665103_enrollment-is-open-to-everyone-now-questions-share-7543830219351031808-0Ee9/",
+      "source": "https://www.linkedin.com/posts/ashlee-jenkins-684665103_enrollment-is-open-to-everyone-now-questions-share-7543830219351031808-0Ee9/",
+      "location": "Owensville, Missouri",
+      "region": "US",
+      "niche": "Wellness coaching",
+      "offer": "12 weeks of Riverside group coaching beginning January 11.",
+      "evidence": "Registration closes January 8 for 10 spots. Virtual coaching is available with scans at Riverside.",
+      "reason": "Her FAQ already answers pricing and attendance questions. Turn it into a short sequence for people still deciding.",
+      "postedAt": "2026-12-30",
+      "postedText": "18h on LinkedIn when checked 30 Dec 2026",
+      "checkedAt": "2026-12-30T18:39:13.338Z",
+      "scoutedAt": "2026-12-30",
+      "availability": "Not confirmed",
+      "message": "Hey Ashlee, I saw your Riverside FAQ and the January 8 deadline. The virtual option and in-person scans stood out as details worth highlighting together. I’ve supported coaching launches. Would you like me to send over a two-email outline for people still weighing up the January group?",
+      "notes": "",
+      "followUp": "",
+      "status": "To review"
+    },
+    {
+      "name": "Wynn Godbold",
+      "id": "post-7543738852511858688",
+      "platform": "Hiring posts",
+      "signalType": "launch",
+      "sourceType": "LinkedIn post",
+      "linkedin": "https://www.linkedin.com/in/wynngodbold/",
+      "postUrl": "https://www.linkedin.com/posts/wynngodbold_were-almost-there-2027-is-knocking-on-the-share-7543738852511858688-grZP/",
+      "source": "https://www.linkedin.com/posts/wynngodbold_were-almost-there-2027-is-knocking-on-the-share-7543738852511858688-grZP/",
+      "location": "Greater Myrtle Beach Area",
+      "region": "US",
+      "niche": "Mindset coaching",
+      "offer": "I’m Possible Discovery starts January 12.",
+      "evidence": "Wynn announced open enrolment and two bonus live group coaching calls.",
+      "reason": "Use the reflection prompt from her announcement to invite replies and show how the live calls help participants apply the material.",
+      "postedAt": "2026-12-29",
+      "postedText": "1d on LinkedIn when checked 30 Dec 2026",
+      "checkedAt": "2026-12-30T18:39:13.338Z",
+      "scoutedAt": "2026-12-30",
+      "availability": "Not confirmed",
+      "message": "Hey Wynn, Your question about what people want to leave in 2026 caught my attention. Would you be open to a short email idea that connects that question to the two live calls in I’m Possible Discovery? I’ve helped coaches with launch emails and would be happy to share an outline before January 12.",
+      "notes": "",
+      "followUp": "",
+      "status": "To review"
     }
   ],
   "lastRunId": "manual-2026-12-04T12:20:15.622Z",
@@ -181,7 +231,7 @@
     "total": 0
   },
   "postCheckpoints": {
-    "hiring": "2026-12-26T10:00:00.000Z",
-    "launch": "2026-12-26T10:00:00.000Z"
+    "launch": "2026-12-30T18:32:52.686Z",
+    "hiring": "2026-12-30T18:32:52.686Z"
   }
 }
